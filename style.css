@@ -1,0 +1,45 @@
+.other-text{
+    margin-left: 25px;
+}
+.gioihan{
+    margin-left: 25px;
+}
+.title{
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.money{
+    width: 80px;
+}
+
+.cents{
+    width: 25px;
+}
+.dollars{
+    margin-left: 15px;
+}
+.survey{
+    width: 60%;
+    table-layout: fixed;
+}
+
+.survey th,
+.survey td{
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.survey th{
+    text-align: center;
+}
+
+.survey td:first-child{
+    width: 40%;
+}
+
+.survey td:not(:first-child),
+.survey th:not(:first-child){
+    width: 15%;
+    text-align: center;
+}
